@@ -1,0 +1,38 @@
+# sim_config.yml
+base_params:
+  C: 0.005
+  beta: 1.0
+  n: 1.3
+  mu_w: 0.0
+  sigma_w: 1.7263       # ≈ sqrt(2.98)
+  x_bar: 100.0
+  kp: 100
+  kh: 1000
+  x0: 0.0000453999      # ≈ exp(-10)
+  sigma_v: 10.0
+
+sim:
+  N: 2000
+  seed: 123
+  cases: ["ruido_proceso", "ruido_salida", "ruido_mixto"]   # agrega "GT_deterministico" si quieres
+  sigma_w_levels: [1.5537, 1.7263, 1.8989]                 # 0.9, 1.0, 1.1 × sqrt(2.98)
+  sigma_v_levels: [7.5, 12.5, 20.0]                        # mm
+  mixed_grid: true
+  sample_K: 300
+  clip_at_threshold: false
+  show_gt_line: true
+  mixed_failure_on: "output"   # "output" (detección por medición) o "state"
+
+outputs:
+  print_df_heads: true
+  make_plots: true
+  plot_groups: ["proc", "out", "mix"]   # cuáles PMF de RUL comparar
+  save_plots: false
+  plots_dir: "plots"
+
+  save_csv: false
+  csv_dir: "data"
+  csv_names:
+    proc: "proc_rul_pmf.csv"
+    out:  "out_rul_pmf.csv"
+    mix:  "mix_rul_pmf.csv"
