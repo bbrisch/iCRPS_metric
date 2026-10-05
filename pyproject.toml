@@ -1,5 +1,5 @@
 [project]
-name = "crps-decomposition"
+name = "iCRPS_metric"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
