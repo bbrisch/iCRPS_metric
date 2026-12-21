@@ -82,3 +82,7 @@ MIT, see `LICENSE`.
 - Benjamin Brito Schiele ([@bbrisch](https://github.com/bbrisch))
 - Leonardo Baldo ([@leonbaldo](https://github.com/leonbaldo))
 - Jorge Garcia-Bustos ([@mp204](https://github.com/mp204))
+
+## Acknowledgements
+
+The work of Benjamin Brito Schiele and Nick Eleftheroglou has been funded by the IntelliWind Doctoral Network, granted under the Horizon Europe MSCA Doctoral Network programme, Grant agreement 101168725. The work of Leonardo Baldo is part of the project PNRR-NGEU, which has received funding from the MUR--DM 352/2022. The work of Jorge E. García Bustos has been supported by ANID-PFCHA/Doctorado Nacional/2022-21221213. This work was supported in part by ANID FONDECYT 1250036, Advanced Center for Electrical and Electronic Engineering, ANID Basal Project CIA250006.
