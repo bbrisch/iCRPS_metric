@@ -6,11 +6,11 @@ The paper proposes the Interpretable CRPS (iCRPS), an extension of the Continuou
 
 1. **Generalization.** The ground truth is allowed to be a probability distribution instead of a single value, so the same formulation covers PD–Point, Point–Point and PD–PD comparisons:
 
-   iCRPS(F_X, F_Y) = ∫ (F_X(x) − F_Y(x))² dx
+   $$iCRPS(F_X, F_Y) = ∫ \big(F_X(x) − F_Y(x)\big)² dx$$
 
 2. **Decomposition.** The score is split into an accuracy term (the area between the two means) and an uncertainty-sharpness term (the two tail areas), so it is possible to tell whether a bad score comes from bias or from a miscalibrated spread:
 
-   iCRPS = iCRPS_acc + iCRPS_unc
+   $$iCRPS = iCRPS_{acc} + iCRPS_{unc}$$
 
 This repository contains the fatigue crack growth simulator used as case study, the implementation of iCRPS and of the metrics it is benchmarked against (MAE, MSE, NLL, Jensen-Shannon divergence, Wasserstein-1), and the notebooks that reproduce the figures and tables of the paper.
 
@@ -27,7 +27,7 @@ simulated_case.ipynb      Simulated case study (Sections 4 and 5 of the paper)
 experimental_case.ipynb   C-MAPSS case study (Section 6)
 ```
 
-The figures in the root folder are the ones exported by the notebooks.
+The figures in the root folder are the ones created by the notebooks.
 
 ## Installation
 
@@ -79,6 +79,6 @@ MIT, see `LICENSE`.
 
 ## Contributors
 
-- Benjamin Brito Schiele (@bbrisch)
-- Leonardo Baldo (@leonbaldo)
-- Jorge Garcia-Bustos (@mp204)
+- Benjamin Brito Schiele ([@bbrisch](https://github.com/bbrisch))
+- Leonardo Baldo ([@leonbaldo](https://github.com/leonbaldo))
+- Jorge Garcia-Bustos ([@mp204](https://github.com/mp204))
